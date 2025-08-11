@@ -1,0 +1,9 @@
+-- Удаление индексов
+DROP INDEX IF EXISTS idx_subscriptions_user_id;
+DROP INDEX IF EXISTS idx_subscriptions_service_name;
+DROP INDEX IF EXISTS idx_subscriptions_start_date;
+DROP INDEX IF EXISTS idx_subscriptions_end_date;
+DROP INDEX IF EXISTS idx_subscriptions_created_at;
+
+-- Удаление таблицы подписок
+DROP TABLE IF EXISTS subscriptions;

@@ -1,0 +1,17 @@
+# Конфигурация сервера
+server:
+  port: "8080"
+
+# Конфигурация базы данных
+database:
+  host: "postgres"
+  port: 5432
+  user: "subscription_user"
+  password: "subscription_password"
+  dbname: "subscription_db"
+  sslmode: "disable"
+
+# Логирование
+logging:
+  level: "info"
+  format: "json"
